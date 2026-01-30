@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Full-Stack<br>🌱 I’m currently learning about Game-Dev<br>👨‍💻 My all detail available on https://milan-suryavanshi.netlify.app/<br>💬 Ask me about Web Development<br>📫 How to reach me: milansuryavanshi27@gmail.com
+🔭 I’m working on Full-Stack Development<br>🌱 I’m Software Developer<br>👨‍💻 My all detail available on https://anshu-jangra.netlify.app/<br>💬 Ask me about Web Development<br>📫 How to reach me: anshujangra2705@gmail.com
 
 
 ## 🌐 Socials:
